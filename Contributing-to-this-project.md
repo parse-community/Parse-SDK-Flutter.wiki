@@ -1,5 +1,3 @@
-Welcome to the Parse-SDK-Flutter wiki!
-
 ### We highly encourage everybody to contribute to this repository.
 
 Please note that we are developing on the [development branch](https://github.com/parse-community/Parse-SDK-Flutter/tree/development).
